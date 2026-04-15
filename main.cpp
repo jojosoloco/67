@@ -8,7 +8,7 @@ int main() {
 
         std::shared_ptr<Entity> hero = engine.create_hero();
         Heroes::make_wizard(hero);
-        Heroes::make_elf(hero);
+        // Heroes::make_elf(hero);
 
         engine.run();
     }

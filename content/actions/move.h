@@ -3,10 +3,8 @@
 
 class Move : public Action {
 public:
-    Move(vec());
+   Move(Vec direction);
     Result perform(Engine& engine, std::shared_ptr<Entity> entity) override;
+    private:
+    Vec direction;
 };
-
-Result Move::perform(Engine& engine, std::shared_ptr<Entity> entity) {
-return success();
-}
